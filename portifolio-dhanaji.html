@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dhanaji Rao | Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", Tahoma, sans-serif;
+    }
+
+    body {
+      background: #f9fafb;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    /* NAVBAR */
+    header {
+      background: #1f7a63;
+      padding: 15px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: white;
+      position: sticky;
+      top: 0;
+    }
+
+    header a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+      font-weight: 500;
+    }
+
+    /* HERO */
+    .hero {
+      padding: 90px 20px;
+      text-align: center;
+      background: #e6f4f1;
+    }
+
+    .hero h1 {
+      font-size: 2.8rem;
+      color: #1f7a63;
+    }
+
+    .hero p {
+      margin: 10px 0 25px;
+      font-size: 1.1rem;
+    }
+
+    .buttons a {
+      padding: 10px 22px;
+      margin: 5px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .primary-btn {
+      background: #1f7a63;
+      color: white;
+    }
+
+    .secondary-btn {
+      border: 2px solid #1f7a63;
+      color: #1f7a63;
+    }
+
+    /* SECTIONS */
+    section {
+      padding: 60px 70px;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+      color: #1f7a63;
+    }
+
+    /* SKILLS */
+    .skills {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+      gap: 15px;
+    }
+
+    .skill-box {
+      background: white;
+      padding: 12px;
+      text-align: center;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    }
+
+    /* PROJECTS */
+    .project {
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      margin-bottom: 20px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+    }
+
+    .project a {
+      display: inline-block;
+      margin-top: 10px;
+      color: #1f7a63;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    /* CONTACT */
+    .contact {
+      background: #1f7a63;
+      color: white;
+      text-align: center;
+      padding: 50px 20px;
+    }
+
+    .contact p {
+      margin: 8px 0;
+    }
+
+    /* FOOTER */
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #155e4c;
+      color: white;
+    }
+
+    @media (max-width: 768px) {
+      section {
+        padding: 40px 20px;
+      }
+
+      .hero h1 {
+        font-size: 2.2rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h3>Dhanaji Rao</h3>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <div class="hero">
+    <h1>Gandi Dhanaji Rao</h1>
+    <p>B.Tech CSE | Entry-Level Software Developer</p>
+
+    <div class="buttons">
+      <a href="#contact" class="primary-btn">Contact Me</a>
+     </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I am a Computer Science graduate from GITAM University with a strong interest in
+      software development and cloud technologies. I enjoy building practical projects
+      and continuously improving my technical skills.
+    </p>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <h2>Technical Skills</h2>
+    <div class="skills">
+      <div class="skill-box">Java</div>
+      <div class="skill-box">SQL</div>
+      <div class="skill-box">HTML</div>
+      <div class="skill-box">CSS</div>
+     </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <h2>Projects & Internship</h2>
+
+    <div class="project">
+      <h3>Secure Cloud Storage System</h3>
+      <p>
+        Developed a cloud-based storage solution with encryption to ensure secure
+        file uploads and restricted access for authorized users only.
+      </p>
+    </div>
+
+    <div class="project">
+      <h3>AWS Cloud Computing Internship</h3>
+      <p>
+        Hands-on experience in deploying applications, managing cloud resources,
+        and applying security best practices using AWS.
+      </p>
+       
+    </div>
+    <div class="project">
+        <h3>
+            Crud Operations
+        </h3>
+        <p>
+         Developed a CRUD web application to create, read, update, and delete records.
+
+        </p>
+     </div>
+  </section>
+
+  <!-- CONTACT -->
+  <div class="contact" id="contact">
+    <h2>Get in Touch</h2>
+    <p>Email: dhanajigandi@gmail.com</p>
+    <p>Phone: 9014889166</p>
+    <p>Visakhapatnam, India</p>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2026 Gandi Dhanaji Rao
+  </footer>
+
+</body>
+</html>
